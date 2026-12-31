@@ -1,0 +1,1782 @@
+{
+  "AnchorChoice": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Anchor/AnchorChoice.lean",
+    "public": "lean/AnchorChoice.lean",
+    "sha256": "581976bfd6f4cfc3a7d052d78479f0f4c3ac4d3c563ee0a63b4bde48e0975de5"
+  },
+  "AnchorGraph": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Anchor/AnchorGraph.lean",
+    "public": "lean/AnchorGraph.lean",
+    "sha256": "b16df9f6bccce49c74caee43ed50d3421c71b45cbc6fb2f0baabbe0af27a92fd"
+  },
+  "ShellBudget": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Final/ShellBudget.lean",
+    "public": "lean/ShellBudget.lean",
+    "sha256": "30aa13ca38b062df68acc5ff494070913c44349d853f2b09d4f42f500aeb6dab"
+  },
+  "ShellCore": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Final/ShellCore.lean",
+    "public": "lean/ShellCore.lean",
+    "sha256": "ee50a50f1ddb2dd5c609ffe60d0b1090a43fb05893539ac624f1915f6eb6b4d3"
+  },
+  "ShellGeometry": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Final/ShellGeometry.lean",
+    "public": "lean/ShellGeometry.lean",
+    "sha256": "8a03b61cc5d7a2d888ab3531d91a8a2ce74929e69d8452240aa1f20bd612b826"
+  },
+  "ShellSlopes": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Final/ShellSlopes.lean",
+    "public": "lean/ShellSlopes.lean",
+    "sha256": "08b612adb4a63f335bb4a6fa409bcce3533cb4545225f3448c9b6cbf9227ad1d"
+  },
+  "ShiftAudit": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Large/ShiftAudit.lean",
+    "public": "lean/ShiftAudit.lean",
+    "sha256": "be3497a2742ff4c623cac3728dd9f537aae5ca6f9ad07caab1ddafa73b4aad8c"
+  },
+  "ShiftLinear": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Large/ShiftLinear.lean",
+    "public": "lean/ShiftLinear.lean",
+    "sha256": "d92b287487e35559b996e6bc7e268dd6ae2af1cd85dbea6915ef8d988b1da8ae"
+  },
+  "ShiftMesh": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Large/ShiftMesh.lean",
+    "public": "lean/ShiftMesh.lean",
+    "sha256": "5805fb6f345a371a6158262a3ffb073ed701df4d4106dad51236c0e31cfb8f05"
+  },
+  "ShiftObstruction": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Large/ShiftObstruction.lean",
+    "public": "lean/ShiftObstruction.lean",
+    "sha256": "080e5bb13b5e79f84ebbbca1bcbda511c7054ad59f902f8b293d7bda812e6f06"
+  },
+  "ShiftOrbit": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Large/ShiftOrbit.lean",
+    "public": "lean/ShiftOrbit.lean",
+    "sha256": "60133a000e17db5681752491e625c743e25962782b8d055f996478a74ac59f05"
+  },
+  "ShiftRound": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Large/ShiftRound.lean",
+    "public": "lean/ShiftRound.lean",
+    "sha256": "6cef7d9c3995d09e8c7ece701e755ab41fbd4a0212ff389302df1b9aafeb07fa"
+  },
+  "ShiftTriple": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Large/ShiftTriple.lean",
+    "public": "lean/ShiftTriple.lean",
+    "sha256": "bc780a3dea6b9f7a46df9f49eeb673e5e1667ba67b0e158ac8200bc48941d3dc"
+  },
+  "PhaseBin": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Phase/PhaseBin.lean",
+    "public": "lean/PhaseBin.lean",
+    "sha256": "61cc0b789309ed8b68feb5a0c3f75dd033d4cd0a05c85d3ba1b5bfa3467aeef9"
+  },
+  "PhaseCover": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Phase/PhaseCover.lean",
+    "public": "lean/PhaseCover.lean",
+    "sha256": "4246b394a62ad5bfd37c859f45e3ee8bc4b24702272b4cb5d8170649d2ab4296"
+  },
+  "PhasePair": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Phase/PhasePair.lean",
+    "public": "lean/PhasePair.lean",
+    "sha256": "84ca74fbe94c8e537a26875af27e7c898575d7d4a3e2f35b49780faa542a3ec4"
+  },
+  "PhaseSafe": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Phase/PhaseSafe.lean",
+    "public": "lean/PhaseSafe.lean",
+    "sha256": "ce8cfff6c7782b2b090a036a06717cac113f2048e3c62ad552ede6935e06070d"
+  },
+  "SlopeAudit": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeAudit.lean",
+    "public": "lean/SlopeAudit.lean",
+    "sha256": "134593ccbdcaed7ee301ba987ce0ef625f725bba98bb083a5c397c4ab23217cd"
+  },
+  "SlopeAverage": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeAverage.lean",
+    "public": "lean/SlopeAverage.lean",
+    "sha256": "aad13a23c100606ebc5553c3c673e95257e6fdb45678e06b866834a324b7ad20"
+  },
+  "SlopeBlocks": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeBlocks.lean",
+    "public": "lean/SlopeBlocks.lean",
+    "sha256": "ab09bbc63049011c9687ff8cea6db934b81987007a6ab6602d0cbb8430ae3f0d"
+  },
+  "SlopeBudget": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeBudget.lean",
+    "public": "lean/SlopeBudget.lean",
+    "sha256": "c50a2f7d47cfb31a8047cb93c71979c5f67c48130cdf4769334cf000b870fd56"
+  },
+  "SlopeEnter": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeEnter.lean",
+    "public": "lean/SlopeEnter.lean",
+    "sha256": "58b176f07197cb5b6e861da9484e3dfcdc98cde319f98e9ff750f99298cc791a"
+  },
+  "SlopeInner": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeInner.lean",
+    "public": "lean/SlopeInner.lean",
+    "sha256": "7470e35e9804b8033425b0a70248cb5a07ba7dd6c57e24647dec2150ef91d651"
+  },
+  "SlopeLabels": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeLabels.lean",
+    "public": "lean/SlopeLabels.lean",
+    "sha256": "b028a3f3c1eb6874b1272bd91a07a5205bc8e06d2719a5bc8c29e390e09afe97"
+  },
+  "SlopeMark": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeMark.lean",
+    "public": "lean/SlopeMark.lean",
+    "sha256": "3443302746137b28612b41305c4805726f8bf350333fb5ee3154a4de82616eb3"
+  },
+  "SlopeModerate": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeModerate.lean",
+    "public": "lean/SlopeModerate.lean",
+    "sha256": "0ce68f1b9c76cb3e51e3dbd3c02ad10027906dcb404d27a740c42066915923a5"
+  },
+  "SlopeOuter": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeOuter.lean",
+    "public": "lean/SlopeOuter.lean",
+    "sha256": "ff0698b556ae6efe5befe921460049013b73ceecab6b4c14eed568ee17ca02c4"
+  },
+  "SlopeOuterCost": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeOuterCost.lean",
+    "public": "lean/SlopeOuterCost.lean",
+    "sha256": "8e257a1c029cfa28e4de72a49d2fd350116dcb0592b87a556d935382dc8183fd"
+  },
+  "SlopePhase": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopePhase.lean",
+    "public": "lean/SlopePhase.lean",
+    "sha256": "30cc281183a1f0652b5628cfa24e4bdae900773cdb861034972ae08f51c36ae8"
+  },
+  "SlopeShift": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeShift.lean",
+    "public": "lean/SlopeShift.lean",
+    "sha256": "ae0626770dfb52e1e1a0754b468e3a1f845743ec5a4fd5c7e70dc44d130ba8fc"
+  },
+  "SlopeSides": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeSides.lean",
+    "public": "lean/SlopeSides.lean",
+    "sha256": "541628b1456ebd68d35cdb0abc2a15de8eeccdb9d4907d89e8a6e3d1c66a2c64"
+  },
+  "SlopeTally": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Slopes/SlopeTally.lean",
+    "public": "lean/SlopeTally.lean",
+    "sha256": "600f3f3ed2d4fa2d0d1eef629bb7d865cb45f57f128e41c2005cc91f3ce1757d"
+  },
+  "TrianglePiece": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Unit/TrianglePiece.lean",
+    "public": "lean/TrianglePiece.lean",
+    "sha256": "6df7e53f0445d16573b25ea3b7c03472f846e583b19d86a0ad9f23101eeeb460"
+  },
+  "UnitBox": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Unit/UnitBox.lean",
+    "public": "lean/UnitBox.lean",
+    "sha256": "3b413709b46cb7fd448ec32b61204cd2167e239f189a880fbb79205b4ba1c3e2"
+  },
+  "UnitResonance": {
+    "source": "GB18-R10/01_LR_SingletonTriple/Unit/UnitResonance.lean",
+    "public": "lean/UnitResonance.lean",
+    "sha256": "1873db00d98ed2e0cb5d8688e252d1682c3ebeb39be9aa9e7b76721869420527"
+  },
+  "DoubleStarBudget": {
+    "source": "GB18-R10/02_LR_DoubleStar/DoubleStarBudget.lean",
+    "public": "lean/DoubleStarBudget.lean",
+    "sha256": "2d30a478322878abde6cad7b0ce6aef1c74350370c4d162275ddf58b6dcda869"
+  },
+  "DoubleStarCore": {
+    "source": "GB18-R10/02_LR_DoubleStar/DoubleStarCore.lean",
+    "public": "lean/DoubleStarCore.lean",
+    "sha256": "466fe9a3cd2799cb18f1100e65424573f24198eb8050e9db7c0d35c7b0eeae05"
+  },
+  "DoubleStarCount": {
+    "source": "GB18-R10/02_LR_DoubleStar/DoubleStarCount.lean",
+    "public": "lean/DoubleStarCount.lean",
+    "sha256": "fd148f73617e757907455a50f195e77cbe8577d5b25bf5f21f181f4f39d47208"
+  },
+  "DoubleStarRect": {
+    "source": "GB18-R10/02_LR_DoubleStar/DoubleStarRect.lean",
+    "public": "lean/DoubleStarRect.lean",
+    "sha256": "a58262206e473c6b53c704339d74c26a6a1b35bfff05c2ef152f924925a8f1d1"
+  },
+  "DoubleStarShort": {
+    "source": "GB18-R10/02_LR_DoubleStar/DoubleStarShort.lean",
+    "public": "lean/DoubleStarShort.lean",
+    "sha256": "a46bcd7bc5b6c808a2b49f404360c7c4ee0884eb63dd910a6d467f820fffecb7"
+  },
+  "OrderedCut": {
+    "source": "GB18-R10/03_LR_RankNine/OrderedCut.lean",
+    "public": "lean/OrderedCut.lean",
+    "sha256": "3d415aced810ef03952b163e04eed8166e52aa9917262e0e79b700c4e367e17a"
+  },
+  "PairCut": {
+    "source": "GB18-R10/03_LR_RankNine/PairCut.lean",
+    "public": "lean/PairCut.lean",
+    "sha256": "a85fbf111d7225329b444566f36faabc99578a770e0595d64225a91ddcaf46c0"
+  },
+  "PairOutside": {
+    "source": "GB18-R10/03_LR_RankNine/PairOutside.lean",
+    "public": "lean/PairOutside.lean",
+    "sha256": "836a29c5a4d2970de5b67c64a961b573f2e412ef03839e6e015cf0fb46795bf1"
+  },
+  "PairRank": {
+    "source": "GB18-R10/03_LR_RankNine/PairRank.lean",
+    "public": "lean/PairRank.lean",
+    "sha256": "275b98e9a1b607b5368ca5c45f6ca97b36539078eb3b37bc3187d6f131cbaeb7"
+  },
+  "PairRows": {
+    "source": "GB18-R10/03_LR_RankNine/PairRows.lean",
+    "public": "lean/PairRows.lean",
+    "sha256": "f0067e322740debff76162140ab3fb3e6f8fbad45965d450d2d82ffe5d4db6dd"
+  },
+  "RankTen": {
+    "source": "GB18-R10/03_LR_RankNine/RankTen.lean",
+    "public": "lean/RankTen.lean",
+    "sha256": "62a79b7d434700d996cdf66c3010d5a4c30ab0db72865abcd96a19c6f911844a"
+  },
+  "AnyCut": {
+    "source": "GB18-R10/04_LR_Assembly/AnyCut.lean",
+    "public": "lean/AnyCut.lean",
+    "sha256": "d996abe3c59f6b3bfd9d81409126a3f2f851d644ec28c83f281a61c848e236fc"
+  },
+  "CutBase": {
+    "source": "GB18-R10/04_LR_Assembly/CutBase.lean",
+    "public": "lean/CutBase.lean",
+    "sha256": "cfba405a36df1fe92a3ec17a75aab24ef95c7e7156a76f64cb0c044df5ebda45"
+  },
+  "ThreeArcBound": {
+    "source": "GB18-R10/04_LR_Assembly/ThreeArcBound.lean",
+    "public": "lean/ThreeArcBound.lean",
+    "sha256": "bbcf0fdca2bc285a54ffbddb40adee69611ec3a5d453656d3d5c1c9586d4c4cb"
+  },
+  "ScaledAudit": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledAudit.lean",
+    "public": "lean/ScaledAudit.lean",
+    "sha256": "361d6467a189eb179d09d10742d88f11d3d65d2c3afd3481ec692cf28a7658ce"
+  },
+  "ScaledAvoid": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledAvoid.lean",
+    "public": "lean/ScaledAvoid.lean",
+    "sha256": "a5894372d23e42bf4de703707b7ff54c03bee8e9246e46a518a50a41800d4094"
+  },
+  "ScaledBlocks": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledBlocks.lean",
+    "public": "lean/ScaledBlocks.lean",
+    "sha256": "a7c2911b92fd570c9e539cd28b88065df92a2f36868c0b1a33b910dcb537fb7b"
+  },
+  "ScaledBox": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledBox.lean",
+    "public": "lean/ScaledBox.lean",
+    "sha256": "c69a52b06ef616a1a0dffedda8d915917d0dec4f18b1d72526b01f6d362312b7"
+  },
+  "ScaledCoords": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledCoords.lean",
+    "public": "lean/ScaledCoords.lean",
+    "sha256": "6edac9c4bc9545ddecb339ab00d2e2e0806a5e53fa704f3e60383d5dfde60ea5"
+  },
+  "ScaledForm": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledForm.lean",
+    "public": "lean/ScaledForm.lean",
+    "sha256": "c84cf4e434626b5f7cdfa0f2c553fa9df04aea201a6e767e23a9dcae2d5d5355"
+  },
+  "ScaledLabels": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledLabels.lean",
+    "public": "lean/ScaledLabels.lean",
+    "sha256": "33fbc37e776efce9697f6db9fb91fa3b475a956c3c8e807095bc690ef3180efa"
+  },
+  "ScaledLarge": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledLarge.lean",
+    "public": "lean/ScaledLarge.lean",
+    "sha256": "9b9eb893b160f3009c6caea6d70f7ca796a1c8529f5c04941ca9b51fc93ce645"
+  },
+  "ScaledLines": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledLines.lean",
+    "public": "lean/ScaledLines.lean",
+    "sha256": "8acbbc5b22c113818581e313c1e4e9f0a23298ab53630e396c9dc6897b1a1b4c"
+  },
+  "ScaledMedium": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledMedium.lean",
+    "public": "lean/ScaledMedium.lean",
+    "sha256": "a3cb3ce6f8e3f69f626021cf1b8fa930fcc8106524e8612c92810da0975d14c7"
+  },
+  "ScaledProbe": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledProbe.lean",
+    "public": "lean/ScaledProbe.lean",
+    "sha256": "37fc300d504a63a67a61dd34066adc531ba5faf2e480d4a1b20fd85c9ed7bbeb"
+  },
+  "ScaledShift": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledShift.lean",
+    "public": "lean/ScaledShift.lean",
+    "sha256": "2382c18f8262b7ddb6e22272188a2335d2190378c476754b317fce54a966b250"
+  },
+  "ScaledTally": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledTally.lean",
+    "public": "lean/ScaledTally.lean",
+    "sha256": "36ce821818742fe8a64517cd3f629f99ffdc4168cf7b9a37b5df9aeee4328666"
+  },
+  "ScaledTriangle": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledTriangle.lean",
+    "public": "lean/ScaledTriangle.lean",
+    "sha256": "e6f8859c6800b7c9ad2b99534e16954cd913242cc6a81060370d77b3b4600773"
+  },
+  "ScaledTriple": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledTriple.lean",
+    "public": "lean/ScaledTriple.lean",
+    "sha256": "172493706a07d32d046a43dc3ecb9a7c8d59b45d6a42907281d702e33a6eaa7a"
+  },
+  "ScaledUnit": {
+    "source": "GB18-R10/05_LR_GeneralN/Arcs/ScaledUnit.lean",
+    "public": "lean/ScaledUnit.lean",
+    "sha256": "55479fdd6a34b71f84f5b97262d3b925b484c51809ea29513df3a49f104d11fd"
+  },
+  "BandAudit": {
+    "source": "GB18-R10/05_LR_GeneralN/Bands/BandAudit.lean",
+    "public": "lean/BandAudit.lean",
+    "sha256": "531ae3d6d7f2e9047d93df99da7449aa589fef970a233f75f5580e51e2f2cb1f"
+  },
+  "BandBounds": {
+    "source": "GB18-R10/05_LR_GeneralN/Bands/BandBounds.lean",
+    "public": "lean/BandBounds.lean",
+    "sha256": "ef8506329fed789e19a6b9feb745ddb9dc7f208fb2ece2393342d6fe6a89ba9b"
+  },
+  "BandBudget": {
+    "source": "GB18-R10/05_LR_GeneralN/Bands/BandBudget.lean",
+    "public": "lean/BandBudget.lean",
+    "sha256": "8114d77c31c2df84994611d3b6b54f97eb4f2c67b9d3f2019b037c3d7e0cf55d"
+  },
+  "BandCompare": {
+    "source": "GB18-R10/05_LR_GeneralN/Bands/BandCompare.lean",
+    "public": "lean/BandCompare.lean",
+    "sha256": "edae300812981f556a0d1b12cfe8eb70fbf0e6960a3b5cf681b86573c5779ac4"
+  },
+  "BandCount": {
+    "source": "GB18-R10/05_LR_GeneralN/Bands/BandCount.lean",
+    "public": "lean/BandCount.lean",
+    "sha256": "552f9bee89b3e2a4f7927996814d87ab6f2e839142380c9f74024c25464e5cc6"
+  },
+  "BandField": {
+    "source": "GB18-R10/05_LR_GeneralN/Bands/BandField.lean",
+    "public": "lean/BandField.lean",
+    "sha256": "84869401cf45b57da8323cd16f7ca754d328a43599d99e4bb7a912423090327b"
+  },
+  "BandOdd": {
+    "source": "GB18-R10/05_LR_GeneralN/Bands/BandOdd.lean",
+    "public": "lean/BandOdd.lean",
+    "sha256": "fe106bf690a04fc8cff8808648ef2d4e92b69d8076f8545d7f7d1021e9fe87fa"
+  },
+  "BandRank": {
+    "source": "GB18-R10/05_LR_GeneralN/Bands/BandRank.lean",
+    "public": "lean/BandRank.lean",
+    "sha256": "dda1b2fd8f86b7d03d73a2b38ef5cc9acd590ee2ffc344378c46d22f88b039c2"
+  },
+  "BandThreshold": {
+    "source": "GB18-R10/05_LR_GeneralN/Bands/BandThreshold.lean",
+    "public": "lean/BandThreshold.lean",
+    "sha256": "13867fed357e07c55fc1d4b1fea189ae0849bee3a926aec33632f36328cfd2f3"
+  },
+  "RectWeight": {
+    "source": "GB18-R10/05_LR_GeneralN/Cones/RectWeight.lean",
+    "public": "lean/RectWeight.lean",
+    "sha256": "219db2ae2c78ebdc2ae2c136aa7408d342bfd4bffc783d0ad0c2d15a380eb017"
+  },
+  "PinAudit": {
+    "source": "GB18-R10/05_LR_GeneralN/Field/PinAudit.lean",
+    "public": "lean/PinAudit.lean",
+    "sha256": "766e573febb2b3459b5c35edaa2b47e69877726d37c8ddb1ae20d122191ea2b6"
+  },
+  "PinBasis": {
+    "source": "GB18-R10/05_LR_GeneralN/Field/PinBasis.lean",
+    "public": "lean/PinBasis.lean",
+    "sha256": "e0fb8793d67e28eb43f6b6fde18ccb8d439fa017aa9a331dadcccb66ea4a8a6a"
+  },
+  "PinCases": {
+    "source": "GB18-R10/05_LR_GeneralN/Field/PinCases.lean",
+    "public": "lean/PinCases.lean",
+    "sha256": "3d1ed87e525c866490056ea3a8ce6a1034acd2a467eb3585a911435501c79c06"
+  },
+  "PinCone": {
+    "source": "GB18-R10/05_LR_GeneralN/Field/PinCone.lean",
+    "public": "lean/PinCone.lean",
+    "sha256": "34e04e49edf2ef064dc1b63dc3893e8497510a1ff8c7aae612b643122687b59c"
+  },
+  "PinFan": {
+    "source": "GB18-R10/05_LR_GeneralN/Field/PinFan.lean",
+    "public": "lean/PinFan.lean",
+    "sha256": "a6402d82349cc276d1cc03662da08dd75fd3336c60bebfdfc48d6e6113d16c2a"
+  },
+  "PinRank": {
+    "source": "GB18-R10/05_LR_GeneralN/Field/PinRank.lean",
+    "public": "lean/PinRank.lean",
+    "sha256": "a6815a2d725b92f6b7b79422d66c8d1e642627c530d3f248d80a1a5487a40c3d"
+  },
+  "PinRows": {
+    "source": "GB18-R10/05_LR_GeneralN/Field/PinRows.lean",
+    "public": "lean/PinRows.lean",
+    "sha256": "7f72fa8587f1575cf8fbd44349412ae33c0dbcdc229c97f8d3a2119d5f1aa410"
+  },
+  "TraceAudit": {
+    "source": "GB18-R10/05_LR_GeneralN/Flats/TraceAudit.lean",
+    "public": "lean/TraceAudit.lean",
+    "sha256": "04e5103b439d78b992e14d08119cea07f7d526fe9fabb363fd5baaed9f2b8e2e"
+  },
+  "TraceAxial": {
+    "source": "GB18-R10/05_LR_GeneralN/Flats/TraceAxial.lean",
+    "public": "lean/TraceAxial.lean",
+    "sha256": "5c3382b66b31ad0470fc07ce58ddb5d25a5561c8ac013ccf24ceea057d15dfa6"
+  },
+  "TraceColumn": {
+    "source": "GB18-R10/05_LR_GeneralN/Flats/TraceColumn.lean",
+    "public": "lean/TraceColumn.lean",
+    "sha256": "7b95a87d26458fc4477809152ee76a7b5694893e6742118d425ee1017a8a9258"
+  },
+  "TraceGlobal": {
+    "source": "GB18-R10/05_LR_GeneralN/Flats/TraceGlobal.lean",
+    "public": "lean/TraceGlobal.lean",
+    "sha256": "578a920225aec18c0a1d49bf5e4d685b1aeb8837ccc6be52746a0a564ab6e901"
+  },
+  "TraceIsolated": {
+    "source": "GB18-R10/05_LR_GeneralN/Flats/TraceIsolated.lean",
+    "public": "lean/TraceIsolated.lean",
+    "sha256": "55164930361cff0bcbe8b3ac924a7dc562c3c7e4a09a5cd08530810dbd5a73ce"
+  },
+  "TraceMask": {
+    "source": "GB18-R10/05_LR_GeneralN/Flats/TraceMask.lean",
+    "public": "lean/TraceMask.lean",
+    "sha256": "18508f1181d3537d3b16c8f96ad79c613a0508d54b64db9688faa705eeff0fa6"
+  },
+  "TraceNear": {
+    "source": "GB18-R10/05_LR_GeneralN/Flats/TraceNear.lean",
+    "public": "lean/TraceNear.lean",
+    "sha256": "804bbd062b6fecc10f4784b1a7baca7fe5fdbc41e26b586b049dcc212d7b6942"
+  },
+  "TracePrime": {
+    "source": "GB18-R10/05_LR_GeneralN/Flats/TracePrime.lean",
+    "public": "lean/TracePrime.lean",
+    "sha256": "4d4508372924e5b63839930c5dd1e059c62f6b70613fa2d1444d7d9749eb6d3b"
+  },
+  "TraceSplit": {
+    "source": "GB18-R10/05_LR_GeneralN/Flats/TraceSplit.lean",
+    "public": "lean/TraceSplit.lean",
+    "sha256": "0899f0847448e1370305b4f41c71d199c82150b1b85f9b0e203f64c0f6d9d172"
+  },
+  "ForestAudit": {
+    "source": "GB18-R10/05_LR_GeneralN/Forest/ForestAudit.lean",
+    "public": "lean/ForestAudit.lean",
+    "sha256": "919713c7be2c8421d1b2505a23a158eb4c6ec8b02a7205dfe0abceaa957ad79c"
+  },
+  "ForestBudget": {
+    "source": "GB18-R10/05_LR_GeneralN/Forest/ForestBudget.lean",
+    "public": "lean/ForestBudget.lean",
+    "sha256": "8df4d8413b3cc2517f41b617066ad032a95f1e45a2eaefc4c7dbd829d0e6d451"
+  },
+  "ForestCharge": {
+    "source": "GB18-R10/05_LR_GeneralN/Forest/ForestCharge.lean",
+    "public": "lean/ForestCharge.lean",
+    "sha256": "5d72bc7e07742261774921a91fa7246732b95911c447de55f8c35fb706f3daf9"
+  },
+  "ForestCount": {
+    "source": "GB18-R10/05_LR_GeneralN/Forest/ForestCount.lean",
+    "public": "lean/ForestCount.lean",
+    "sha256": "1d4d6049278e3b15e5c4a545461c47014c80a0cb8aa50fccd2b8c66bf0a19e1c"
+  },
+  "ForestLinear": {
+    "source": "GB18-R10/05_LR_GeneralN/Forest/ForestLinear.lean",
+    "public": "lean/ForestLinear.lean",
+    "sha256": "321a0ae90f6c758bc8b2febb749265aab0ea3eec7167946742fc75afefd200f9"
+  },
+  "ForestNeighbours": {
+    "source": "GB18-R10/05_LR_GeneralN/Forest/ForestNeighbours.lean",
+    "public": "lean/ForestNeighbours.lean",
+    "sha256": "60ce3e71a44317b1b7c4163d5dee89562adb06263c20a0d3086734da8d64887b"
+  },
+  "ForestPins": {
+    "source": "GB18-R10/05_LR_GeneralN/Forest/ForestPins.lean",
+    "public": "lean/ForestPins.lean",
+    "sha256": "fb8f2c3c1b7fb34477baf99c108d8efe2c78ecedd91cabc54b1772271526b0b6"
+  },
+  "ForestSparseR10": {
+    "source": "GB18-R10/05_LR_GeneralN/Forest/ForestSparseR10.lean",
+    "public": "lean/ForestSparseR10.lean",
+    "sha256": "dea70d589ef39d5b4d6ac11090cb8ba74dc17cbb582a9540713e13730162efbb"
+  },
+  "AngleCarrier": {
+    "source": "GB18-R10/05_LR_GeneralN/Gram/AngleCarrier.lean",
+    "public": "lean/AngleCarrier.lean",
+    "sha256": "2acfeb5396f021a89e8ebfeb8bae8e1c4d6b09cfab413d831934ee3723c3e0c6"
+  },
+  "AngleCount": {
+    "source": "GB18-R10/05_LR_GeneralN/Gram/AngleCount.lean",
+    "public": "lean/AngleCount.lean",
+    "sha256": "b8f0027dea8c1cd210db601eb96082ac2777a134cb7880b135e6ad07df6e6bbc"
+  },
+  "AngleCrowd": {
+    "source": "GB18-R10/05_LR_GeneralN/Gram/AngleCrowd.lean",
+    "public": "lean/AngleCrowd.lean",
+    "sha256": "b3ecc1fe186c4b0db65ee0c445806366d94131286c4db14c2887c17ec2550456"
+  },
+  "AngleExcess": {
+    "source": "GB18-R10/05_LR_GeneralN/Gram/AngleExcess.lean",
+    "public": "lean/AngleExcess.lean",
+    "sha256": "eac6ce623cf93e0c121f81f44e5744075a4a675279359e036eb908779dc6bc7e"
+  },
+  "AngleGate": {
+    "source": "GB18-R10/05_LR_GeneralN/Gram/AngleGate.lean",
+    "public": "lean/AngleGate.lean",
+    "sha256": "cbae05f608aa28cb739d6ec59292be8e3e300f82e81d63dc9ac5792381758e0c"
+  },
+  "AngleGram": {
+    "source": "GB18-R10/05_LR_GeneralN/Gram/AngleGram.lean",
+    "public": "lean/AngleGram.lean",
+    "sha256": "cb2f928c79fdb213869473e2df4d5951ab2fab9b63ec15872877107a76b3e594"
+  },
+  "AngleLow": {
+    "source": "GB18-R10/05_LR_GeneralN/Gram/AngleLow.lean",
+    "public": "lean/AngleLow.lean",
+    "sha256": "f493010c10999ff4962bd0a382f558ce22183be18bef0bee6ce3a6f62abd3c8c"
+  },
+  "AngleMix": {
+    "source": "GB18-R10/05_LR_GeneralN/Gram/AngleMix.lean",
+    "public": "lean/AngleMix.lean",
+    "sha256": "92a064b703fc597dd74f8f929bb250ca15739a903cfb34a850e16a1fbb4c28e6"
+  },
+  "AngleMode": {
+    "source": "GB18-R10/05_LR_GeneralN/Gram/AngleMode.lean",
+    "public": "lean/AngleMode.lean",
+    "sha256": "ca3f8fb3147778fc5b38ce4a98c71a55aa690d1960faea20876137d5c73ce9c6"
+  },
+  "AngleRanges": {
+    "source": "GB18-R10/05_LR_GeneralN/Gram/AngleRanges.lean",
+    "public": "lean/AngleRanges.lean",
+    "sha256": "99992cd8ea6117e37279803242bdd01db201a156595918e0ebb4cf1d91335e9d"
+  },
+  "EchoAggregate": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoAggregate.lean",
+    "public": "lean/EchoAggregate.lean",
+    "sha256": "ee53a531ff46c7d298d358dea3a41964c31e8b6dd0ac161b4b4c71e0ce0e259c"
+  },
+  "EchoApply": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoApply.lean",
+    "public": "lean/EchoApply.lean",
+    "sha256": "7db2e309db9620dff6d96f31d667ec1cc7af157f01a98e9c4cc2b132a73d23d3"
+  },
+  "EchoArith": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoArith.lean",
+    "public": "lean/EchoArith.lean",
+    "sha256": "d4b32407ceb92e1ba37fae1df64ff625ff22c83d55f6cc22cd478785260dd3d4"
+  },
+  "EchoBase": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoBase.lean",
+    "public": "lean/EchoBase.lean",
+    "sha256": "b9ec16a74ee67299dc49a0f5bee4b1cadca02147c74af1ef6d6a5733e3e6f936"
+  },
+  "EchoCount": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoCount.lean",
+    "public": "lean/EchoCount.lean",
+    "sha256": "abf938e56b026c62a9a1e8e272e59415946ae7ea510ef4c2295833fdc5870de8"
+  },
+  "EchoFactor": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoFactor.lean",
+    "public": "lean/EchoFactor.lean",
+    "sha256": "f63af1ad1e3655713b9d2d613aa358ae083fb277b84c0a88d4a85aa74bb92c81"
+  },
+  "EchoIntervals": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoIntervals.lean",
+    "public": "lean/EchoIntervals.lean",
+    "sha256": "2472a05dab2aff87a54a12ad90dd53b038fa7ca6d0303a014ec60ed6e2a957a1"
+  },
+  "EchoLine": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoLine.lean",
+    "public": "lean/EchoLine.lean",
+    "sha256": "d41c90e6cbd9dae6825663b5a1eb2ecb07acc9deedf9b6267b6c938984372772"
+  },
+  "EchoLow": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoLow.lean",
+    "public": "lean/EchoLow.lean",
+    "sha256": "58fca33ebfc95c40236de2dbee2e34eaacc62109fd25b9b2c436fcfffff09a37"
+  },
+  "EchoMain": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoMain.lean",
+    "public": "lean/EchoMain.lean",
+    "sha256": "379906a32924faa9c6c91bfc0021d300e2c1036d489d8af1541a3f206bfe2902"
+  },
+  "EchoMode": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoMode.lean",
+    "public": "lean/EchoMode.lean",
+    "sha256": "be2e2f746955fdabc0e78c4680e723b45691c3b270a5d4665bc7e87299badd63"
+  },
+  "EchoPerm": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/EchoPerm.lean",
+    "public": "lean/EchoPerm.lean",
+    "sha256": "1ba77cd5df3f3322656612bb5922010b82c213ced6c775602d736608ad00e10d"
+  },
+  "HarmonicAudit": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/HarmonicAudit.lean",
+    "public": "lean/HarmonicAudit.lean",
+    "sha256": "cbc81e6cee1a726b01b49cd044f66861ad833ebc7b84983043180a8f12032c48"
+  },
+  "LiftPair": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/LiftPair.lean",
+    "public": "lean/LiftPair.lean",
+    "sha256": "509f64524375e97f45da149096abe59b44b23d2bdc17f549d496807d1469ca6a"
+  },
+  "LiftRange": {
+    "source": "GB18-R10/05_LR_GeneralN/Harmonic/LiftRange.lean",
+    "public": "lean/LiftRange.lean",
+    "sha256": "4db873449b4aea119dd26cf15aabc819835c6295d28479cc8e6c9a359726462c"
+  },
+  "IncidenceAudit": {
+    "source": "GB18-R10/05_LR_GeneralN/Incidence/IncidenceAudit.lean",
+    "public": "lean/IncidenceAudit.lean",
+    "sha256": "a8b9214f0e798324ea2d8478aa61c631dcc21d1b2bedeb60d32a8837fbea4eac"
+  },
+  "SpreadAlgebra": {
+    "source": "GB18-R10/05_LR_GeneralN/Incidence/SpreadAlgebra.lean",
+    "public": "lean/SpreadAlgebra.lean",
+    "sha256": "ae291a7c91c2e7091a3bddb94c4dd5e10ac085c3e3377075fb4161303038b173"
+  },
+  "SpreadBounds": {
+    "source": "GB18-R10/05_LR_GeneralN/Incidence/SpreadBounds.lean",
+    "public": "lean/SpreadBounds.lean",
+    "sha256": "1b0ea3a57afe21243f80562bea66c4a83231892cd930892aa4f53a9d84acadb6"
+  },
+  "SpreadDefs": {
+    "source": "GB18-R10/05_LR_GeneralN/Incidence/SpreadDefs.lean",
+    "public": "lean/SpreadDefs.lean",
+    "sha256": "24d08b6a9d657bfd1cca3527724322b9d8103ca35dfab1d9cd4d5aa8132f5acd"
+  },
+  "SpreadLift": {
+    "source": "GB18-R10/05_LR_GeneralN/Incidence/SpreadLift.lean",
+    "public": "lean/SpreadLift.lean",
+    "sha256": "0af7da67b56d72baba55fd835b5059a8ec742de96cebd6792c9cb23a81be2921"
+  },
+  "SpreadSums": {
+    "source": "GB18-R10/05_LR_GeneralN/Incidence/SpreadSums.lean",
+    "public": "lean/SpreadSums.lean",
+    "sha256": "07303bab5b04169ab70a6e35767acc4945d6a5f67dfa67ff7dc7d511811eca98"
+  },
+  "SixIntegral": {
+    "source": "GB18-R10/05_LR_GeneralN/SixIntegral.lean",
+    "public": "lean/SixIntegral.lean",
+    "sha256": "b2cd606d196d755295a0c66ff06114b3095b0dc8bd52f812c5d7748df3734fc7"
+  },
+  "SixPolynomial": {
+    "source": "GB18-R10/05_LR_GeneralN/SixPolynomial.lean",
+    "public": "lean/SixPolynomial.lean",
+    "sha256": "03b68eee991e483ec8fe4808a14aeda1b77f8e65de261c05dea1ecaf06e0415c"
+  },
+  "SixR10Audit": {
+    "source": "GB18-R10/05_LR_GeneralN/SixR10Audit.lean",
+    "public": "lean/SixR10Audit.lean",
+    "sha256": "7e631f0afdc1da7602ef7f4d9fcbdb99e218bb78e67c7993d96fc87e5ea8c067"
+  },
+  "SixSamples": {
+    "source": "GB18-R10/05_LR_GeneralN/SixSamples.lean",
+    "public": "lean/SixSamples.lean",
+    "sha256": "79933c2582195c3e17af01d7621a3c902eea3358c0340b5b48f4ebd0535ea884"
+  },
+  "SixScale": {
+    "source": "GB18-R10/05_LR_GeneralN/SixScale.lean",
+    "public": "lean/SixScale.lean",
+    "sha256": "fcd407ee4be8fa9d27ce7079f97b8a7ae876ea4bc3e9ee5cd02ce618fd879890"
+  },
+  "SixUniform": {
+    "source": "GB18-R10/05_LR_GeneralN/SixUniform.lean",
+    "public": "lean/SixUniform.lean",
+    "sha256": "f31a66d978c1c7b7854752917b28a5e2ca2665806f91ee2a64afe341f62fd093"
+  },
+  "KernAlgebra": {
+    "source": "GB18-R10/05_LR_GeneralN/Wide/KernAlgebra.lean",
+    "public": "lean/KernAlgebra.lean",
+    "sha256": "8e0f275962e1826c27997c2ae2a0f23da4d2374c17f8edfecf9c0c1d3dcda4c7"
+  },
+  "KernCap": {
+    "source": "GB18-R10/05_LR_GeneralN/Wide/KernCap.lean",
+    "public": "lean/KernCap.lean",
+    "sha256": "a758db98a7f57d7d8a21d7601d0395efef4778e368902ddad8fef1f9c43492aa"
+  },
+  "KernCount": {
+    "source": "GB18-R10/05_LR_GeneralN/Wide/KernCount.lean",
+    "public": "lean/KernCount.lean",
+    "sha256": "9f9b4be1a704cf1e01f30648b58198639c669c949e3fd3e863c6df849b4f230e"
+  },
+  "KernEscape": {
+    "source": "GB18-R10/05_LR_GeneralN/Wide/KernEscape.lean",
+    "public": "lean/KernEscape.lean",
+    "sha256": "432123439d3a8907fb6fa908bcb4a3697611faa1bd6ceff987fe8c83f9a82055"
+  },
+  "KernLocal": {
+    "source": "GB18-R10/05_LR_GeneralN/Wide/KernLocal.lean",
+    "public": "lean/KernLocal.lean",
+    "sha256": "90ac1f9441e9e444c582230e259eed74f50de2a7a78f2a5e2363c59b1edf7acd"
+  },
+  "KernProject": {
+    "source": "GB18-R10/05_LR_GeneralN/Wide/KernProject.lean",
+    "public": "lean/KernProject.lean",
+    "sha256": "c78640f70dbc0e75d8f1152fb15e2a224697283e4ea57c0ea661c49071894717"
+  },
+  "KernRank": {
+    "source": "GB18-R10/05_LR_GeneralN/Wide/KernRank.lean",
+    "public": "lean/KernRank.lean",
+    "sha256": "d334061db198ade428fb1692bd25d50a9a00601db1bcf6e64f6a3f5dd697f458"
+  },
+  "KernSum": {
+    "source": "GB18-R10/05_LR_GeneralN/Wide/KernSum.lean",
+    "public": "lean/KernSum.lean",
+    "sha256": "32fd79b001eec90139b05cd190090fd9c10924d8aaaf9a19a228d6b52fd870ed"
+  },
+  "WideAudit": {
+    "source": "GB18-R10/05_LR_GeneralN/Wide/WideAudit.lean",
+    "public": "lean/WideAudit.lean",
+    "sha256": "1792ef2907871944065afce7a8bdd1b4949f0dc5c7c5a9f3bdd20eee85285c91"
+  },
+  "EntryCells": {
+    "source": "GB18-R10/08_LR_CorankOne/AuditCells/EntryCells.lean",
+    "public": "lean/EntryCells.lean",
+    "sha256": "9d2900a2e1c9af4e9b6520f26786835ddb809b56c91e0744a143026024a7fa68"
+  },
+  "EntryDrift": {
+    "source": "GB18-R10/08_LR_CorankOne/AuditDrift/EntryDrift.lean",
+    "public": "lean/EntryDrift.lean",
+    "sha256": "f773d920af3366480fd87eb920d9081c57909235fa100be6feaf7ff78c30273a"
+  },
+  "EntryGrowth": {
+    "source": "GB18-R10/08_LR_CorankOne/AuditGrowth/EntryGrowth.lean",
+    "public": "lean/EntryGrowth.lean",
+    "sha256": "b6c1934bf155ae7e471173403ff36b75efa6ce2c6ab583e22a4ebd063a48dd05"
+  },
+  "EntryOrbit": {
+    "source": "GB18-R10/08_LR_CorankOne/AuditOrbit/EntryOrbit.lean",
+    "public": "lean/EntryOrbit.lean",
+    "sha256": "7245c6e09afec27b3f42701a34425ab8e43bda1c84820c275d543b7ca2e84e6e"
+  },
+  "CellCost": {
+    "source": "GB18-R10/08_LR_CorankOne/CellCost.lean",
+    "public": "lean/CellCost.lean",
+    "sha256": "913208092e6ce1a675c5daf5da32964130c954fe4e6412372b2015467f9671c9"
+  },
+  "CellPlan": {
+    "source": "GB18-R10/08_LR_CorankOne/CellPlan.lean",
+    "public": "lean/CellPlan.lean",
+    "sha256": "e6fa0dc4792e1b4923f273685533c0196113b32921b9ed75c32d99795594db79"
+  },
+  "CcrGrid": {
+    "source": "GB18-R10/08_LR_CorankOne/Chen/CcrGrid.lean",
+    "public": "lean/CcrGrid.lean",
+    "sha256": "3625e4d99ba7584a463c9682bf5d7becc5065f9746267392249470dcc8ad7232"
+  },
+  "CcrNineteen": {
+    "source": "GB18-R10/08_LR_CorankOne/Chen/CcrNineteen.lean",
+    "public": "lean/CcrNineteen.lean",
+    "sha256": "32a950f9ee53b3e96b0fffee0122c935a296940fbe30322c1d64817b55fa5d13"
+  },
+  "CcrTransfer": {
+    "source": "GB18-R10/08_LR_CorankOne/Chen/CcrTransfer.lean",
+    "public": "lean/CcrTransfer.lean",
+    "sha256": "3eefad8c4ad0109edc1fbc5f02f63fdc63ab479c89eee708b252a5e673eb98c3"
+  },
+  "DriftProgression": {
+    "source": "GB18-R10/08_LR_CorankOne/DriftProgression.lean",
+    "public": "lean/DriftProgression.lean",
+    "sha256": "64e142d94f4a4b51df9815a192a4acf365eb970bfad356a4379b367c9199ae35"
+  },
+  "FixedGroup": {
+    "source": "GB18-R10/08_LR_CorankOne/FixedGroup.lean",
+    "public": "lean/FixedGroup.lean",
+    "sha256": "b78d2fcdb218563e24bbda72351fb0921680a75c5dd3a0a9554ce11e7f823069"
+  },
+  "GapCells": {
+    "source": "GB18-R10/08_LR_CorankOne/GapCells.lean",
+    "public": "lean/GapCells.lean",
+    "sha256": "b09fc93d61864618f3831bedd4880b438ee96c6ffa2178b928ee6a9eab517e30"
+  },
+  "GapChain": {
+    "source": "GB18-R10/08_LR_CorankOne/GapChain.lean",
+    "public": "lean/GapChain.lean",
+    "sha256": "5d5590bd659f7979b7c2acaeae9f32d4c1cd23fa62b88d88770cf05156a4b327"
+  },
+  "GapCollision": {
+    "source": "GB18-R10/08_LR_CorankOne/GapCollision.lean",
+    "public": "lean/GapCollision.lean",
+    "sha256": "e8dd2f9f930ed2c96e799a2842380294d2a8c3e2ffb8cd991769a9431f00e3ad"
+  },
+  "GapPlans": {
+    "source": "GB18-R10/08_LR_CorankOne/GapPlans.lean",
+    "public": "lean/GapPlans.lean",
+    "sha256": "db690b3d97df753bf54430c71e0476df9e10001ae33689b16652bed0e2629cd2"
+  },
+  "GapTriple": {
+    "source": "GB18-R10/08_LR_CorankOne/GapTriple.lean",
+    "public": "lean/GapTriple.lean",
+    "sha256": "0282054a317d76d7203de21b9cd80b4f11a986c1450eb9cec4248cfc6d012a32"
+  },
+  "GapWings": {
+    "source": "GB18-R10/08_LR_CorankOne/GapWings.lean",
+    "public": "lean/GapWings.lean",
+    "sha256": "73a9aa67d91a77b2b2654ae652362074ee7b0ea4128b852a5df59528fba8aa30"
+  },
+  "GroupEscape": {
+    "source": "GB18-R10/08_LR_CorankOne/GroupEscape.lean",
+    "public": "lean/GroupEscape.lean",
+    "sha256": "e8a5933b3b0ee84ade55ffc6d7121b2c63dc36ee5038f0b7c4c5b4bb1ec8a033"
+  },
+  "GroupGain": {
+    "source": "GB18-R10/08_LR_CorankOne/GroupGain.lean",
+    "public": "lean/GroupGain.lean",
+    "sha256": "29df0c19fed41ace7f964fbce977681ff7c913efb346394abce99dd7fc49735a"
+  },
+  "GroupPair": {
+    "source": "GB18-R10/08_LR_CorankOne/GroupPair.lean",
+    "public": "lean/GroupPair.lean",
+    "sha256": "b27f7340a60d4c4ed855f12ff23cac1c1d391ce4c428eb55a887f4598d57650b"
+  },
+  "GroupScale": {
+    "source": "GB18-R10/08_LR_CorankOne/GroupScale.lean",
+    "public": "lean/GroupScale.lean",
+    "sha256": "36774274b48c6136f371088da7010fdb7893b8c19bb85e1fd4bb7d5cca66108b"
+  },
+  "GroupWindow": {
+    "source": "GB18-R10/08_LR_CorankOne/GroupWindow.lean",
+    "public": "lean/GroupWindow.lean",
+    "sha256": "34447158c93807b6120b1ef7bf2c5c19493eff59d10e691f92d862c844f54c12"
+  },
+  "OrbitApprox": {
+    "source": "GB18-R10/08_LR_CorankOne/Orbit/OrbitApprox.lean",
+    "public": "lean/OrbitApprox.lean",
+    "sha256": "8c0b88fe9176d3486285247c1cce536c94fecc87f26926fbcf794c01d4ca253f"
+  },
+  "OrbitClock": {
+    "source": "GB18-R10/08_LR_CorankOne/Orbit/OrbitClock.lean",
+    "public": "lean/OrbitClock.lean",
+    "sha256": "21f8a7283201aa2962b47980f68e4bf449af6c8b27c62bd886641e1823b07f4d"
+  },
+  "OrbitCount": {
+    "source": "GB18-R10/08_LR_CorankOne/Orbit/OrbitCount.lean",
+    "public": "lean/OrbitCount.lean",
+    "sha256": "ba88424463520e3fa471ccfd1df61aef469e027bc1f5565143f39fce173f0f35"
+  },
+  "OrbitExceptions": {
+    "source": "GB18-R10/08_LR_CorankOne/Orbit/OrbitExceptions.lean",
+    "public": "lean/OrbitExceptions.lean",
+    "sha256": "201c8dd0f16dcbefbf659039b4d7202cd7fbbff90d8341f474f82e3edf0e04a9"
+  },
+  "OrbitGrid": {
+    "source": "GB18-R10/08_LR_CorankOne/Orbit/OrbitGrid.lean",
+    "public": "lean/OrbitGrid.lean",
+    "sha256": "5b0ae7b3c6b8a61cecba5c4295f5ed757043301aa7a541af527e6ce2205eb839"
+  },
+  "OrbitNormalize": {
+    "source": "GB18-R10/08_LR_CorankOne/Orbit/OrbitNormalize.lean",
+    "public": "lean/OrbitNormalize.lean",
+    "sha256": "1ae2c7e9205180585dc270ff5578125e68477f9a98c9e146bf9e703d8af3c378"
+  },
+  "OrbitRigid": {
+    "source": "GB18-R10/08_LR_CorankOne/Orbit/OrbitRigid.lean",
+    "public": "lean/OrbitRigid.lean",
+    "sha256": "5725bee60cded5b0caf4f92169faf0bdd75f933859ea812827aa0bcdc296e4ea"
+  },
+  "OrbitWalk": {
+    "source": "GB18-R10/08_LR_CorankOne/Orbit/OrbitWalk.lean",
+    "public": "lean/OrbitWalk.lean",
+    "sha256": "a02ee65fea4592226bfdaa87ee45ea3885d404febb0e625025c3288cbf83a70a"
+  },
+  "PhaseChoice": {
+    "source": "GB18-R10/08_LR_CorankOne/PhaseChoice.lean",
+    "public": "lean/PhaseChoice.lean",
+    "sha256": "c60045e158ca12219ead10f73cd030aeeb51c660592f8c77c1d42f5b8fb0f0bb"
+  },
+  "PhaseGaps": {
+    "source": "GB18-R10/08_LR_CorankOne/PhaseGaps.lean",
+    "public": "lean/PhaseGaps.lean",
+    "sha256": "930625d596b9bde2b3648432b54eba8665a66565af265e9525e4259b75c08e91"
+  },
+  "PhaseReturn": {
+    "source": "GB18-R10/08_LR_CorankOne/PhaseReturn.lean",
+    "public": "lean/PhaseReturn.lean",
+    "sha256": "b1c5d8043fbdbd41aea1907f7a4e7b256e12f69e668e5b3c01ffb4d78e62dfd1"
+  },
+  "PlanClock": {
+    "source": "GB18-R10/08_LR_CorankOne/PlanClock.lean",
+    "public": "lean/PlanClock.lean",
+    "sha256": "731a3c764e90d1541cb49c66b2e34dbd21014267ab928f2ece118803eeb6898a"
+  },
+  "RatioClock": {
+    "source": "GB18-R10/08_LR_CorankOne/RatioClock.lean",
+    "public": "lean/RatioClock.lean",
+    "sha256": "ce40af2835696789fa9f2c618a3c5dbaf09fbc00bfefc6a857186476edb3fe50"
+  },
+  "Stationary": {
+    "source": "GB18-R10/08_LR_CorankOne/Stationary.lean",
+    "public": "lean/Stationary.lean",
+    "sha256": "711f8253026afb6e59bbb5a51e6dee3998c04d3dc1cc803ffc6cb81fbe349d22"
+  },
+  "TenAverage": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenAverage.lean",
+    "public": "lean/TenAverage.lean",
+    "sha256": "c9566b2f9c23945195f380c342e97b8969f141e98e3f63f7f2dd6e7669824927"
+  },
+  "TenBudget": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenBudget.lean",
+    "public": "lean/TenBudget.lean",
+    "sha256": "d53d6999471c005c8313f4e882eb39be53dced308ffd503f581eca40c51b926e"
+  },
+  "TenClear": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenClear.lean",
+    "public": "lean/TenClear.lean",
+    "sha256": "42f0df96a81e3c5f6e3fd27b341b5c1f19760dd9c136b186f41eda237b63c373"
+  },
+  "TenClock": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenClock.lean",
+    "public": "lean/TenClock.lean",
+    "sha256": "afae1018952aa02f1183450ad8125c9ae80c2e045d22cf65cfe6575e1b1d10cb"
+  },
+  "TenCounting": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenCounting.lean",
+    "public": "lean/TenCounting.lean",
+    "sha256": "6b6bd4d98a4a4c511b26f31cdd3df863637c7221a18f581c49c741635c61492e"
+  },
+  "TenCover": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenCover.lean",
+    "public": "lean/TenCover.lean",
+    "sha256": "33a6549cc0bd07c88db68a3a90d79e0d96185e18fc48f7cb520113b2afae58a0"
+  },
+  "TenDummy": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenDummy.lean",
+    "public": "lean/TenDummy.lean",
+    "sha256": "36ed00fa120cacaa65ba7564b35c7cde33338b08cab6ddd9b011f61f47bb5f09"
+  },
+  "TenEven": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenEven.lean",
+    "public": "lean/TenEven.lean",
+    "sha256": "5886cf65bc84b2ba86976a4f39f1c0a410b0f72040921fad08fee768d51b06e5"
+  },
+  "TenHeight": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenHeight.lean",
+    "public": "lean/TenHeight.lean",
+    "sha256": "04856dbded9feefd7f485b43c7a32182a4da321b867a17f1956a141c249d0cf4"
+  },
+  "TenLarge": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenLarge.lean",
+    "public": "lean/TenLarge.lean",
+    "sha256": "bd47ce999a4fc503bb4a5b314123ece6a75f96f9cb20e50497977e6617b0c25e"
+  },
+  "TenLevel": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenLevel.lean",
+    "public": "lean/TenLevel.lean",
+    "sha256": "0a179af5106b8ad25f46b0c1474a93c7daab3e4f6eacadd6372e1c76d38830bf"
+  },
+  "TenMiddle": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenMiddle.lean",
+    "public": "lean/TenMiddle.lean",
+    "sha256": "fe9cc2abee5a4430160037499c7638b6482d634542e3e0b2cbf5426881c7bfdc"
+  },
+  "TenMix": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenMix.lean",
+    "public": "lean/TenMix.lean",
+    "sha256": "794c260a2d44bce3f0d9fa74071647b544da73bf6507e69a9c79eeac295b821b"
+  },
+  "TenModel": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenModel.lean",
+    "public": "lean/TenModel.lean",
+    "sha256": "3465776100f9e9cb1e8174117351d7efc26fee57a6e6cbd0a391e48eb0e8c1e7"
+  },
+  "TenMoves": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenMoves.lean",
+    "public": "lean/TenMoves.lean",
+    "sha256": "b076e63cfb6857cc6691e6d491411de2eefe7efbb65aa747cbabd30b331e6e28"
+  },
+  "TenPulse": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenPulse.lean",
+    "public": "lean/TenPulse.lean",
+    "sha256": "f41d7b6cf1e6781c6001d72f9599939ca78825f8b0fda1f07514d4429a7d9dde"
+  },
+  "TenRigid": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenRigid.lean",
+    "public": "lean/TenRigid.lean",
+    "sha256": "c63d35d4ce20d198996d00fc3ed22b68aec85e6d891b01a410e0128bf6a7ff7d"
+  },
+  "TenSafe": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenSafe.lean",
+    "public": "lean/TenSafe.lean",
+    "sha256": "a6ffacd1de1e919426632877f898e67481df67445a1e3c7ea4d4c4f77119b23d"
+  },
+  "TenSampling": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenSampling.lean",
+    "public": "lean/TenSampling.lean",
+    "sha256": "76d5db7289f9a435bc7bdba7cff89bf0e1f77bbceea7dde0c5454fbd3a704a3a"
+  },
+  "TenSpare": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenSpare.lean",
+    "public": "lean/TenSpare.lean",
+    "sha256": "96bf76546ffaf4c4b3755fe86c0a7ca97add5d5590c50489a312cc61e19c3115"
+  },
+  "TenSpread": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenSpread.lean",
+    "public": "lean/TenSpread.lean",
+    "sha256": "476af5f8fb6f657da54880d65fa644112b60b0465137f938645d2cb103a3ac94"
+  },
+  "TenThird": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenThird.lean",
+    "public": "lean/TenThird.lean",
+    "sha256": "f24ecb113ef686b0a291380293abb3168f0a23def610e7b72ed35ce92fd4c29b"
+  },
+  "TenTour": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenTour.lean",
+    "public": "lean/TenTour.lean",
+    "sha256": "f7e9a8a5d940d386d4163d9bb7256f6edbf1adcfccbf809ce46a8c11c2a2ae28"
+  },
+  "TenTranslate": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenTranslate.lean",
+    "public": "lean/TenTranslate.lean",
+    "sha256": "c9c2c4467e30d06a19adf1ef9f69d40f8b0ebb55edb4e7ccaaeae3183e06eb27"
+  },
+  "TenTriple": {
+    "source": "GB18-R10/08_LR_CorankOne/Ten/TenTriple.lean",
+    "public": "lean/TenTriple.lean",
+    "sha256": "b3cfdb073ffd8913b9bbe7aa44d94fc9461d9659197315db9fd2c8ac3a4370a0"
+  },
+  "VariableAnchors": {
+    "source": "GB18-R10/08_LR_CorankOne/VariableAnchors.lean",
+    "public": "lean/VariableAnchors.lean",
+    "sha256": "da5f1976e650e337dd416cf9bdf121c1839d24b05f5eb4e81fd3f454f21d4af5"
+  },
+  "VariableChain": {
+    "source": "GB18-R10/08_LR_CorankOne/VariableChain.lean",
+    "public": "lean/VariableChain.lean",
+    "sha256": "2cfb52ea61cca9a187bfb83fbf2d28a49ef9e0f5c6ca9fc422584216bd6b10f0"
+  },
+  "VariableSchedule": {
+    "source": "GB18-R10/08_LR_CorankOne/VariableSchedule.lean",
+    "public": "lean/VariableSchedule.lean",
+    "sha256": "56fb2870dc077372a6aac1b83dda9a24944c88ecca83c5a7ba4a5be3ee27517d"
+  },
+  "VariableStep": {
+    "source": "GB18-R10/08_LR_CorankOne/VariableStep.lean",
+    "public": "lean/VariableStep.lean",
+    "sha256": "5a3a4370620ef39be5ed2cbfeabb5024a63fef72502cfae1a3044dc57fbb7655"
+  },
+  "WidthTables": {
+    "source": "GB18-R10/08_LR_CorankOne/WidthTables.lean",
+    "public": "lean/WidthTables.lean",
+    "sha256": "7c95f769248dc99359dceda75ba369cd38dd240898c290078701e1f81d35b870"
+  },
+  "TripleBoundary": {
+    "source": "GB18-R10/11_IndependentReview/Triple/TripleBoundary.lean",
+    "public": "lean/TripleBoundary.lean",
+    "sha256": "386b8cf4771ab7856946318cba844f1a5dee88095a8f465d70825af394d79681"
+  },
+  "EntryField": {
+    "source": "GB18-R10/12_Verification/Field/EntryField.lean",
+    "public": "lean/EntryField.lean",
+    "sha256": "ec4e381668a383ac7db7cb1f8e9a6ac77e28d97732b7c2997051b432a0071c12"
+  },
+  "EntryForest": {
+    "source": "GB18-R10/12_Verification/Forest/EntryForest.lean",
+    "public": "lean/EntryForest.lean",
+    "sha256": "2d1d5abcb5a2dc4cdbf8690a7b7f18dbcd61fdec0f9ef171ee8c717c1996973c"
+  },
+  "EntryScaled": {
+    "source": "GB18-R10/12_Verification/Scaled/EntryScaled.lean",
+    "public": "lean/EntryScaled.lean",
+    "sha256": "84b6483ba8e2ba29065655c13ea7a8481023f4dd5b3bb349205e481c2e6131c3"
+  },
+  "EntrySix": {
+    "source": "GB18-R10/12_Verification/Six/EntrySix.lean",
+    "public": "lean/EntrySix.lean",
+    "sha256": "cbc0a8d502c6cb40827792ae1cf8c6d3d72698c7e9d7abcdf3aa6a5e20771506"
+  },
+  "EntryTwenty": {
+    "source": "GB18-R10/12_Verification/Twenty/EntryTwenty.lean",
+    "public": "lean/EntryTwenty.lean",
+    "sha256": "227e4f29fd88287cbf17604a39ca9cc395392678185518d736c8fea492d1bc2c"
+  },
+  "EntryWide": {
+    "source": "GB18-R10/12_Verification/Wide/EntryWide.lean",
+    "public": "lean/EntryWide.lean",
+    "sha256": "241351de82edff19105cbb042f44a48aa4e97b650bd521b22ae614a65c9b52b4"
+  },
+  "AxisWindow": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/AxisWindow.lean",
+    "public": "lean/AxisWindow.lean",
+    "sha256": "89076eee238fc1582b2e4deda5a8b23a703b558e7410fe0f65669f1e6447aff9"
+  },
+  "BalancedQuad": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BalancedQuad.lean",
+    "public": "lean/BalancedQuad.lean",
+    "sha256": "a856cb5534c5d9fec5eede794a15e3755969dac3ac0c6930c6a70dad0f03e76a"
+  },
+  "BandAverage": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BandAverage.lean",
+    "public": "lean/BandAverage.lean",
+    "sha256": "4475f290b1403c2204754d9c87a2d3235eb4135c5b8fb17f263cb5ce37680b1d"
+  },
+  "BandSpace": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BandSpace.lean",
+    "public": "lean/BandSpace.lean",
+    "sha256": "275fa1aa15408726bf656d0f46d0b7bbbb25fa7ea404ea05500cfb70c05b4f75"
+  },
+  "BernoulliBand": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BernoulliBand.lean",
+    "public": "lean/BernoulliBand.lean",
+    "sha256": "4d86131a8b48deae92d9efd7a922a4415b1232d0c6d75523478e9ccdd5aad5a9"
+  },
+  "BernoulliBound": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BernoulliBound.lean",
+    "public": "lean/BernoulliBound.lean",
+    "sha256": "ebf83a9155e124a6fda33bc21256ba10f858da6b24fce099712c7216faef8b37"
+  },
+  "BernoulliCore": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BernoulliCore.lean",
+    "public": "lean/BernoulliCore.lean",
+    "sha256": "e95b2406654bb9e5a72110e3ad3687dce92437c0819665892652b6d60870bf15"
+  },
+  "BernoulliMask": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BernoulliMask.lean",
+    "public": "lean/BernoulliMask.lean",
+    "sha256": "c92f81db2da6b67984f6c8a4318e972d8484fe3a9436f163fa56b8754796290b"
+  },
+  "BoxMeans": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BoxMeans.lean",
+    "public": "lean/BoxMeans.lean",
+    "sha256": "9c0245e7f26cc2090ebfb4e8a0958139eeff27555242a4a9e447488c8bc6d31a"
+  },
+  "BoxWindow": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BoxWindow.lean",
+    "public": "lean/BoxWindow.lean",
+    "sha256": "a0212b22354585299d67f86930461729d82707e4e64ab240a02d2c42cf92ba93"
+  },
+  "ChebyshevMask": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ChebyshevMask.lean",
+    "public": "lean/ChebyshevMask.lean",
+    "sha256": "22d0f06a58b7bf7df3248e6ee2b3895724f6a8515cd0228178dbdf2f86cf945a"
+  },
+  "Chord": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Chord.lean",
+    "public": "lean/Chord.lean",
+    "sha256": "bd97a4ca0129e91eca8dc78e1f45f11e74b62e4df3c65c9ae1830793184eb946"
+  },
+  "EndpointEnergy": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/EndpointEnergy.lean",
+    "public": "lean/EndpointEnergy.lean",
+    "sha256": "4a6c022a15f58891b2b26e68b0b577a84cf04de0017c73d8a19dae16a9cb2b93"
+  },
+  "EndpointFloor": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/EndpointFloor.lean",
+    "public": "lean/EndpointFloor.lean",
+    "sha256": "e7cc755ab09af2fb9e96b29a980fd36b31c2991434e5aa25773ec183b09ccb57"
+  },
+  "EndpointMean": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/EndpointMean.lean",
+    "public": "lean/EndpointMean.lean",
+    "sha256": "960da8ac653efe21640a08c38c93ca6ac2c207fe0d086066a79b277916260684"
+  },
+  "FarCore": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FarCore.lean",
+    "public": "lean/FarCore.lean",
+    "sha256": "44853b0e498ad3dbcc26f01e89b801578f7692064b6188cf73014fbb8828c3bb"
+  },
+  "FarCount": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FarCount.lean",
+    "public": "lean/FarCount.lean",
+    "sha256": "abc5d614e7ff333d7e47b319aac977a9a54c489dcd10b0a5dec0fbae55769152"
+  },
+  "FarUpper": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FarUpper.lean",
+    "public": "lean/FarUpper.lean",
+    "sha256": "3c75b00696cdbe26abc6972657870a51bb8a5c123f1bf258568413c9b4d9393d"
+  },
+  "FibreCriterion": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FibreCriterion.lean",
+    "public": "lean/FibreCriterion.lean",
+    "sha256": "77ab6d35cd483d74c4e199b4c521ec5c45bec60aa8d9b4797736540fbd44c73e"
+  },
+  "FibreEnvelope": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FibreEnvelope.lean",
+    "public": "lean/FibreEnvelope.lean",
+    "sha256": "88030b91044c0e19205a0b13a95911683c4a4abd6cbea693750204e66b9499e2"
+  },
+  "FibreGrid": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FibreGrid.lean",
+    "public": "lean/FibreGrid.lean",
+    "sha256": "a10463896fef2ba09fe1482bf7fc97a65d81c9bbcca863cc5881839d8b556247"
+  },
+  "FibreKernel": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FibreKernel.lean",
+    "public": "lean/FibreKernel.lean",
+    "sha256": "d0ed8bdcbb4366121c8b21a501cbea6d4cab25c6605ac11cc357211424a095a2"
+  },
+  "FibreModes": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FibreModes.lean",
+    "public": "lean/FibreModes.lean",
+    "sha256": "1160c8c36c4badc043f88bc1fc67d37e86f15b0f33f9606ef80b56504fdd50cb"
+  },
+  "FibreProducts": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FibreProducts.lean",
+    "public": "lean/FibreProducts.lean",
+    "sha256": "42c0b4fc820624971a75d26d21add9a3a75849db4280b2302d1ae9d3beb283a7"
+  },
+  "FibreQuadrature": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FibreQuadrature.lean",
+    "public": "lean/FibreQuadrature.lean",
+    "sha256": "01801ef85f1f30213adbd57a8c0a68c7919578136ff628a4fdbd3cfd32aebe27"
+  },
+  "FlatExists": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/FlatExists.lean",
+    "public": "lean/FlatExists.lean",
+    "sha256": "38824d1f2efb423f29b3ca951030c0c6c46c08d02610abaaaea2512f29ce9ea6"
+  },
+  "ForestCore": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ForestCore.lean",
+    "public": "lean/ForestCore.lean",
+    "sha256": "ef096de5b71cc675224d11d482d53c2486206796e91c3400297b1800a87f5e69"
+  },
+  "ForestGain": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ForestGain.lean",
+    "public": "lean/ForestGain.lean",
+    "sha256": "1d2a4a3d64c91106dcb176bda8ee4639920c5ef0c84d79d3632af4e1e4a66d3d"
+  },
+  "HalfCut": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/HalfCut.lean",
+    "public": "lean/HalfCut.lean",
+    "sha256": "a5aaf8c166fa8348c38bdb0c677fdb4fad6abb4bc59443ebb124f5ac0f93ed02"
+  },
+  "AxisOrder": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment10/AxisOrder.lean",
+    "public": "lean/AxisOrder.lean",
+    "sha256": "edbe0f8a43e8f6871bf2b9eee9b92592289436315ba20f5c7acdb6432b82147a"
+  },
+  "BranchCount": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment10/BranchCount.lean",
+    "public": "lean/BranchCount.lean",
+    "sha256": "a5f813649beb15cbd4f7a3981d9cbe3d2a8391f6954ce468afe1e8c26eb527dc"
+  },
+  "BranchWidth": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment10/BranchWidth.lean",
+    "public": "lean/BranchWidth.lean",
+    "sha256": "c38facb26483d42317a56f24f9ce490c96edc3bd07fb266e1da03db0f399c33b"
+  },
+  "IsolatedSlopes": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment10/IsolatedSlopes.lean",
+    "public": "lean/IsolatedSlopes.lean",
+    "sha256": "9cf03354aac5e9be9d95ffc9ae93a0468ef5eb566f272cc4019bafff1253d4d8"
+  },
+  "JointBound": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment10/JointBound.lean",
+    "public": "lean/JointBound.lean",
+    "sha256": "68d97a99197e6fa3332ca00a496d13db58475bf21d06a20a6ca33ad4c118d861"
+  },
+  "JointCoordinates": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment10/JointCoordinates.lean",
+    "public": "lean/JointCoordinates.lean",
+    "sha256": "bc51068bc1d6beeb2f5ae410b397e573db4b5c3cf7eaee6e6135c69ef4d9acd0"
+  },
+  "JointProgression": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment10/JointProgression.lean",
+    "public": "lean/JointProgression.lean",
+    "sha256": "5abc4774d53d360143091824c33a4c032eee89d11a4655bfdf07aeca06a1c6e2"
+  },
+  "MixedRectangle": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment10/MixedRectangle.lean",
+    "public": "lean/MixedRectangle.lean",
+    "sha256": "6db9606aa7217d78f1c9eba1c43e8e0c0d10746960eb5bb162fc16a055438b3b"
+  },
+  "PrimitiveSlope": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment10/PrimitiveSlope.lean",
+    "public": "lean/PrimitiveSlope.lean",
+    "sha256": "ed510348b9b8279889f7ad240dc6bb542337f61753c707ad77d4296247335240"
+  },
+  "CircularSpacing": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/CircularSpacing.lean",
+    "public": "lean/CircularSpacing.lean",
+    "sha256": "133faf176c259838c36c6dffbd4a43e36db331407e970d150e4f2cf5a9cf89e2"
+  },
+  "Consecutive": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/Consecutive.lean",
+    "public": "lean/Consecutive.lean",
+    "sha256": "ded472d3c91daffb90a269d3479cf564e30525c76e00b1a75445e5c6ce193692"
+  },
+  "DoubleSurplus": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/DoubleSurplus.lean",
+    "public": "lean/DoubleSurplus.lean",
+    "sha256": "f8472adce300f8c620305a533debca6469c7c4501893e46877f2b681ed51edf0"
+  },
+  "FoldedCore": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/FoldedCore.lean",
+    "public": "lean/FoldedCore.lean",
+    "sha256": "d28995334562cdf4b28565b33fd7797663827c370e087a4d6c0dcbb94caa1f24"
+  },
+  "FoldedPhase": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/FoldedPhase.lean",
+    "public": "lean/FoldedPhase.lean",
+    "sha256": "aa8719989c9a58a846560577284d0b232e950f97d750edccf0a7203de4f72d30"
+  },
+  "FoldedWindow": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/FoldedWindow.lean",
+    "public": "lean/FoldedWindow.lean",
+    "sha256": "3958fa5cc4d54c08db34a203ecbbe9cecf5a71a0100f8d49377216d7f1c6ee53"
+  },
+  "PairThirty": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/PairThirty.lean",
+    "public": "lean/PairThirty.lean",
+    "sha256": "54b5287963146f10a96c2bda80a41092cfa9de7f307576c42e116753bc76fae8"
+  },
+  "ShortAxis": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/ShortAxis.lean",
+    "public": "lean/ShortAxis.lean",
+    "sha256": "dcbf377a79f8d01956647bcf4e0a1b90a0de6521cb785540d0c926e49b666f05"
+  },
+  "ShortScale": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/ShortScale.lean",
+    "public": "lean/ShortScale.lean",
+    "sha256": "139e7881e4c31e5e99458c3f61331ea5d2be6d9c56333984dc12bf58c0b7f014"
+  },
+  "SingletonThirty": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/SingletonThirty.lean",
+    "public": "lean/SingletonThirty.lean",
+    "sha256": "c90c283bccd9f9a49012cb7eeba6a76a57a8a1e7161e2fbeeb8077dfae0871d3"
+  },
+  "LinearBlend": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/LinearBlend.lean",
+    "public": "lean/LinearBlend.lean",
+    "sha256": "cbb8b827ee2563f02423963745ddf815d52309bbcd198c3d6262c90e478b91d8"
+  },
+  "LinearObstruction": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/LinearObstruction.lean",
+    "public": "lean/LinearObstruction.lean",
+    "sha256": "2d8c6b747d2a02e135be2c9a2e6fdb98f7f535a3f27bc1db9763aafd697bba86"
+  },
+  "LinearQuadratic": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/LinearQuadratic.lean",
+    "public": "lean/LinearQuadratic.lean",
+    "sha256": "dd7eea7fb453bdd36b314c9987e30144dc766b4be3e7825187f4a4384c9e1bdd"
+  },
+  "LinearVelocity": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/LinearVelocity.lean",
+    "public": "lean/LinearVelocity.lean",
+    "sha256": "226c792a0563e51452e34f335d196411f837fb1fdad15ba84c2a27fe61902c9e"
+  },
+  "MixedTriple": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/MixedTriple.lean",
+    "public": "lean/MixedTriple.lean",
+    "sha256": "92260f0f02765c380bf5abe14489d9e1f87a2a3d3d5d3ccbbef717f4038b110d"
+  },
+  "FieldCut": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ModularBridge/FieldCut.lean",
+    "public": "lean/FieldCut.lean",
+    "sha256": "b1d6fa330483b7001247f63b8412ec53f7094f3aff746677cfb6c3af3d419468"
+  },
+  "FieldRows": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ModularBridge/FieldRows.lean",
+    "public": "lean/FieldRows.lean",
+    "sha256": "1c42a7ca361be4a46f8a7eecb572a427123169caeb202c2173beabf5f24697ed"
+  },
+  "FieldT2": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ModularBridge/FieldT2.lean",
+    "public": "lean/FieldT2.lean",
+    "sha256": "2e2bb12bc0019d60971a78869157eb0602817f63b72c97596646fd30a5c89572"
+  },
+  "PairProbe": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/PairProbe.lean",
+    "public": "lean/PairProbe.lean",
+    "sha256": "da4af90ca17fbe6c15dd9c406edbb6e6ee3b0744ee5f674ca7255d2dcb1102d9"
+  },
+  "PrimeBlockTools": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/PrimeBlockTools.lean",
+    "public": "lean/PrimeBlockTools.lean",
+    "sha256": "6cb36febe2210009d8157e8d49491fad45ece9d2f620d5b75665c4d20ebe5235"
+  },
+  "ProbeAverage": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ProbeAverage.lean",
+    "public": "lean/ProbeAverage.lean",
+    "sha256": "ed70090e98139eb46b00acde389a64c897b2dffe533a8e42f897aa20977baae5"
+  },
+  "ProbeCombo": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ProbeCombo.lean",
+    "public": "lean/ProbeCombo.lean",
+    "sha256": "5dc99cc51163ff3b180879eb365c7674d7c9216c412b203146e4c451e6ac55bd"
+  },
+  "ProductBand": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ProductBand.lean",
+    "public": "lean/ProductBand.lean",
+    "sha256": "14acfbc99e4eb6a01612f580d0c7f8eb030330a67898f9921aa59ddfc4999d15"
+  },
+  "ProductBound": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ProductBound.lean",
+    "public": "lean/ProductBound.lean",
+    "sha256": "1a1e19514bac8f6784bde5d63bfc2565762f98148d19f8a17893c217fe07d315"
+  },
+  "ProductCore": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ProductCore.lean",
+    "public": "lean/ProductCore.lean",
+    "sha256": "3aea2fb394f61fa73cbfbf7c60e8f307725d8553b6ef94a088fcee53ee2302fc"
+  },
+  "ProductMask": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ProductMask.lean",
+    "public": "lean/ProductMask.lean",
+    "sha256": "36c88c8b41a38a8212d9bb15a5d792f84ebcffa3cd6acdc728f477969684d877"
+  },
+  "QuadCore": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/QuadCore.lean",
+    "public": "lean/QuadCore.lean",
+    "sha256": "2fb0745925a10a0495c8b573dcae380524b41d7d00ecaf7853a9e85c94898e46"
+  },
+  "QuadThreshold": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/QuadThreshold.lean",
+    "public": "lean/QuadThreshold.lean",
+    "sha256": "47257ce1e22f35ad5168a0c69030ac654898ac008bc9ca15d793aca2c031fc39"
+  },
+  "RankTwo": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/RankTwo.lean",
+    "public": "lean/RankTwo.lean",
+    "sha256": "7a37e077205a99add4f75a3405f5085703b4d3483edbcf5a0bc9465930f13884"
+  },
+  "SampleBound": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SampleBound.lean",
+    "public": "lean/SampleBound.lean",
+    "sha256": "3701a46e32369dfe11945fdb562618f4200632a3e8990180d91fa3d8306b2638"
+  },
+  "SingletonFifty": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SingletonFifty.lean",
+    "public": "lean/SingletonFifty.lean",
+    "sha256": "5558d229baf1a10fdd4b9687ef62ee5f04d0a7ecee419ab913c02c637910c65f"
+  },
+  "SingletonSurplus": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SingletonSurplus.lean",
+    "public": "lean/SingletonSurplus.lean",
+    "sha256": "fcc1326e2319a7e8df4b574a7b6879e3fd01db0faec989d3c42f286811526bb2"
+  },
+  "SixCount": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SixCount.lean",
+    "public": "lean/SixCount.lean",
+    "sha256": "0225c04689b431714faac4f869949c89513de5adb4ec479a10b85117ba8e3936"
+  },
+  "HeavyGain": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SixGain/HeavyGain.lean",
+    "public": "lean/HeavyGain.lean",
+    "sha256": "f9be9acc3f58bb017fd3f6298ddcced05127e29e48d4137b1e1bafbd31228cef"
+  },
+  "VerticalGain": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SixGain/VerticalGain.lean",
+    "public": "lean/VerticalGain.lean",
+    "sha256": "f0aaca2f24e032be386c121655fbec4a4d72e955944c8b58b6b8f0ca0e67ddee"
+  },
+  "SixGrid": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SixGrid.lean",
+    "public": "lean/SixGrid.lean",
+    "sha256": "ccdd703ebd9b049e50c75b918066e6d9482de86b672c82f0f0c7c453da21c966"
+  },
+  "SmallFlat": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SmallFlat.lean",
+    "public": "lean/SmallFlat.lean",
+    "sha256": "969994ce9a09d2a125427fb5a62614536b53095f1c1afdc3bbd998448aae074b"
+  },
+  "SparseLabels": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SparseLabels.lean",
+    "public": "lean/SparseLabels.lean",
+    "sha256": "058cde04a8c55676186e3a2bba27d72d0f95dee2ffd18ee3e513c5f4af05a238"
+  },
+  "SparseRankCore": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SparseRankCore.lean",
+    "public": "lean/SparseRankCore.lean",
+    "sha256": "0e14b545517c566c84390b7149bfbe42ea30cb31aaa04e98f4fde3077fea5f84"
+  },
+  "SparseTriples": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SparseTriples.lean",
+    "public": "lean/SparseTriples.lean",
+    "sha256": "6a3cd435c98041f8f9c5b104af2cede9445712cfbfa94486fdec39354fad9fdc"
+  },
+  "TwentyRank": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/TwentyRank.lean",
+    "public": "lean/TwentyRank.lean",
+    "sha256": "370364ee08741c54505ef43a6bdfe892d004d8e69e9244c093686a3642ae289c"
+  },
+  "TwentyTriples": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/TwentyTriples.lean",
+    "public": "lean/TwentyTriples.lean",
+    "sha256": "880cd6fb1272b9186744c320b6f91da5400024e3ddd4a7c2340a70d256c27152"
+  },
+  "TwoInOneOut": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/TwoInOneOut.lean",
+    "public": "lean/TwoInOneOut.lean",
+    "sha256": "e6af2fd0025c5cb08d80081d8521c52247086287057e90419cc2790e1530734d"
+  },
+  "TwoPins": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/TwoPins.lean",
+    "public": "lean/TwoPins.lean",
+    "sha256": "f28a68e69196e61761309cf747eed9b9103742e51ef2385e4b994432548e1a1c"
+  },
+  "TwoSpecial": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/TwoSpecial.lean",
+    "public": "lean/TwoSpecial.lean",
+    "sha256": "73b2971bceaa85219af92712f325f5a0bf1348319a3c867cf7d42fee402cdcf4"
+  },
+  "UniformCore": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/UniformCore.lean",
+    "public": "lean/UniformCore.lean",
+    "sha256": "0927842d25b9696e601adc2bb1f36bcfd0021f78cce00f54a815d95eff6b14b6"
+  },
+  "UniformLabels": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/UniformLabels.lean",
+    "public": "lean/UniformLabels.lean",
+    "sha256": "0076966af63685092c26d256f6867c6490ac0db42c550c03dce619e5a3c7ea45"
+  },
+  "R9Assembled": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Assembled.lean",
+    "public": "lean/R9Assembled.lean",
+    "sha256": "692088c46bc9e8e97f2234dbcb7593803e8612c22ab20d49b78bc57efa4da328"
+  },
+  "R9Band": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Band.lean",
+    "public": "lean/R9Band.lean",
+    "sha256": "21daf7d5867a1347a417ded7f63d5ba6d557dde200b1d7dd8e51c1ae23deed6f"
+  },
+  "R9Chain": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Chain.lean",
+    "public": "lean/R9Chain.lean",
+    "sha256": "49167a1596f43a83b153babe96fa43356ee5128b4573fcd6e67c74c4b4ad6fd6"
+  },
+  "R9Cofactor": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Cofactor.lean",
+    "public": "lean/R9Cofactor.lean",
+    "sha256": "5d1df227210519c655b315b53ff5d6438f6b3bf3287a211562c2f0dfa3da48a9"
+  },
+  "R9Core": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Core.lean",
+    "public": "lean/R9Core.lean",
+    "sha256": "0e91efd288a764307777ab0fdbd00fce8b03f565c1dd9df0cc480b30b78256b7"
+  },
+  "R9Doubling": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Doubling.lean",
+    "public": "lean/R9Doubling.lean",
+    "sha256": "aa1a285eeedc95b8c782da60500dfc8fef66ccaeea57c93460fded373478c3b0"
+  },
+  "R9Envelope": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Envelope.lean",
+    "public": "lean/R9Envelope.lean",
+    "sha256": "1291dd15b701dc1a451331f5bda7cf9b5dce194a83eb6c5142cccc8e64ccc2ab"
+  },
+  "R9Fixed": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Fixed.lean",
+    "public": "lean/R9Fixed.lean",
+    "sha256": "10b6ef3fd8599a85f7b6aba69f81b35f7dfeea185ed6be89f456776625fb3d62"
+  },
+  "R9Grid": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Grid.lean",
+    "public": "lean/R9Grid.lean",
+    "sha256": "e62db443670d884937aa14651c691cbd83b89983678e6bdd671c199c1ee02654"
+  },
+  "R9Height": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Height.lean",
+    "public": "lean/R9Height.lean",
+    "sha256": "7aa1c8fb45f68c73514d124bcd4994e4dcd0411fe8bf44b1b90448be6626e15d"
+  },
+  "R9Infinite": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Infinite.lean",
+    "public": "lean/R9Infinite.lean",
+    "sha256": "95c419b3899a971e3cf049091bddbe01229cb8286e4aae147134077b04a5bdd2"
+  },
+  "R9Lift": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Lift.lean",
+    "public": "lean/R9Lift.lean",
+    "sha256": "30322dbcb896288b45a966d5ebeb30bff63d6ba2e77aa0ef3b5c128e15b6d81b"
+  },
+  "R9Odd": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Odd.lean",
+    "public": "lean/R9Odd.lean",
+    "sha256": "32e17d656732119f1e0796384b16c3f342bbdb9b5236203577c066082b4315eb"
+  },
+  "R9Offset": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Offset.lean",
+    "public": "lean/R9Offset.lean",
+    "sha256": "cacb34ff8187c2396677647d95a6badbe8a33dbdf70e018b70d5f6a59f4db5d8"
+  },
+  "R9Packing": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Packing.lean",
+    "public": "lean/R9Packing.lean",
+    "sha256": "b6efb9fdd4e10b277e382f57e0aefce48b03e4a73d03dc24c9a313263d763533"
+  },
+  "R9Progression": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Progression.lean",
+    "public": "lean/R9Progression.lean",
+    "sha256": "af5a9960dd6c947454d0c6fe8633e725b9485efe3de0724a92a82fca184c359a"
+  },
+  "R9Rational": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Rational.lean",
+    "public": "lean/R9Rational.lean",
+    "sha256": "dfc4d8f5253af27ce19814e7f1933ebe6366cb733a7823906339f3ed7e2652c2"
+  },
+  "R9Slot": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Slot.lean",
+    "public": "lean/R9Slot.lean",
+    "sha256": "9d021d52411b47b74d66c75ff249e6598bbf9d0919d0495f8adef69f2c404387"
+  },
+  "R9Slotted": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Slotted.lean",
+    "public": "lean/R9Slotted.lean",
+    "sha256": "a779888d9876bab1ed43aa2e491bb59dfdbc03a7a7fdb1af6d7619617bba33b5"
+  },
+  "R9Spacing": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Spacing.lean",
+    "public": "lean/R9Spacing.lean",
+    "sha256": "9c74d93a74f601ceda32a83e976a4ca8b78c31c111401ab6b93f0c2813a316cf"
+  },
+  "R9Sparse": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Sparse.lean",
+    "public": "lean/R9Sparse.lean",
+    "sha256": "5859221bdf3ed17e4c5cda80663366d760f733bbe97265a61614673096142e39"
+  },
+  "R9Square": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Square.lean",
+    "public": "lean/R9Square.lean",
+    "sha256": "3de6297aae2aabe1899c0deda58fede598c9d04fa385e3bff4f4f340309bbeff"
+  },
+  "R9Steps": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Steps.lean",
+    "public": "lean/R9Steps.lean",
+    "sha256": "5e2c19c7736f91d368ab27d7f6275a99c68a08818b7044b0a873e15c02461f6d"
+  },
+  "R9Twenty": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Twenty.lean",
+    "public": "lean/R9Twenty.lean",
+    "sha256": "4d9f4dedbb1132cd0da3b0f855e342846d7f1aff2ebae76c232f54b140393d7e"
+  },
+  "R9Two": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Two.lean",
+    "public": "lean/R9Two.lean",
+    "sha256": "e6a445f21093baa9aac41f9e313eb35e85a53ee9befbcadfda637ab792a34587"
+  },
+  "R9Wedge": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Wedge.lean",
+    "public": "lean/R9Wedge.lean",
+    "sha256": "57719ea2bd75c585278c7c4fc7486cb66674bae1b62a2ec31ba1e0f026f87f1b"
+  },
+  "R9WedgeUnit": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9WedgeUnit.lean",
+    "public": "lean/R9WedgeUnit.lean",
+    "sha256": "036df5e42a9b94fa75024ffa9dfb90c0432e2fac2ac1ab3f8b0a49c2de71108d"
+  },
+  "R9Weighted": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Weighted.lean",
+    "public": "lean/R9Weighted.lean",
+    "sha256": "2e2209ac437b8ae2538a8828bdced0b77ee64ef8a8f471465f3aab175f278ae2"
+  },
+  "R9Window": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Window.lean",
+    "public": "lean/R9Window.lean",
+    "sha256": "d04e45f468cf6319ececcf057bf53b9dc03267ee72e6ac491dbf9ae3fcfda00f"
+  },
+  "R9MultiSlopes": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment10/R9MultiSlopes.lean",
+    "public": "lean/R9MultiSlopes.lean",
+    "sha256": "af9a4d965595805b702d6790132f3f7fc4db7cacbcfd0747906e49c53ddf61f5"
+  },
+  "R9MultiFold": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/Increment9/R9MultiFold.lean",
+    "public": "lean/R9MultiFold.lean",
+    "sha256": "da57fbd6a28c4ab238209eb59b5a6f1530656a10de4f2b154a6b8a16775e2b31"
+  },
+  "FieldAudit": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ModularBridge/FieldAudit.lean",
+    "public": "lean/FieldAudit.lean",
+    "sha256": "463c8eca91641c29318e81e5b81da829e0f8618cef121f5402e7576a73acae8b"
+  },
+  "FieldJoint": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ModularBridge/FieldJoint.lean",
+    "public": "lean/FieldJoint.lean",
+    "sha256": "95d8ed68a0f5514b511e10e0b72819c66ea128b3ea7089db078ac8490b9df17a"
+  },
+  "R9MultiContinue": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/R9MultiContinue.lean",
+    "public": "lean/R9MultiContinue.lean",
+    "sha256": "42cff9aadd25bfb7143b78ff0f0eca9e213bff68453be196f90f830c8b759229"
+  },
+  "GainAudit": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SixGain/GainAudit.lean",
+    "public": "lean/GainAudit.lean",
+    "sha256": "22783838c58f31b866ddc9457b63921eb4313c0ca1ab92c7a5c8512307341264"
+  },
+  "R9Multiple": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9Multiple.lean",
+    "public": "lean/R9Multiple.lean",
+    "sha256": "5ca618fe24d19738aef53e3a4872a0b3e7444b94e287c020f242d3a7b8049f2c"
+  },
+  "R9ShortPair": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/R9ShortPair.lean",
+    "public": "lean/R9ShortPair.lean",
+    "sha256": "cf8dd35fe003da2060ee415a6e69d0728b5c37ae1cabf7c29b7b6cb55c3d5b54"
+  },
+  "ShiftRatio": {
+    "source": "GB18-R9-Continue/04_LR_CorankOne/Ratio/ShiftRatio.lean",
+    "public": "lean/ShiftRatio.lean",
+    "sha256": "a7c47719183d4a7cc8401a3bccb94f110a8f6adc0599e002ad06c50812cf45b2"
+  },
+  "R9MultiQuadratic": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/R9MultiQuadratic.lean",
+    "public": "lean/R9MultiQuadratic.lean",
+    "sha256": "ddec3af1bddcc5f9b3592a65b88384438b835161528a319fb65337c755082a8a"
+  },
+  "R9MultiFar": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/R9MultiFar.lean",
+    "public": "lean/R9MultiFar.lean",
+    "sha256": "681f721705fbc00c511bb8f5857d5e94c0b72a9909a4050bf53b9eac872827f9"
+  },
+  "QuadTable": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/QuadTable.lean",
+    "public": "lean/QuadTable.lean",
+    "sha256": "1ee531b4817b66e0cd2e941ea270b675ff20e686dd2fcffec58f8319ae5f694e"
+  },
+  "R9MultiTwenty": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/R9MultiTwenty.lean",
+    "public": "lean/R9MultiTwenty.lean",
+    "sha256": "e73fed25daee6fcff8bef0b579c84be96a63811c6aa860b9110f86616e018709"
+  },
+  "R9MultiSparse": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/R9MultiSparse.lean",
+    "public": "lean/R9MultiSparse.lean",
+    "sha256": "60d8f3bbad519ad61d096f2466e24f4802b70941a76a192ce6c9ec8a6ad87e9a"
+  },
+  "R9MultiRank": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/R9MultiRank.lean",
+    "public": "lean/R9MultiRank.lean",
+    "sha256": "d3eef037590a0cc4a6de4dc66bc1aaca0014e8c9118d11fc5970bbd6c5c5c19c"
+  },
+  "R9MultiExtra": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/R9MultiExtra.lean",
+    "public": "lean/R9MultiExtra.lean",
+    "sha256": "c61cc03f827c65e31b3e4f92dd06df08f507be388a890adc462ec590dac8733c"
+  },
+  "R9Multi": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/R9Multi.lean",
+    "public": "lean/R9Multi.lean",
+    "sha256": "761866c34563783b0e5916ff2bcba28cb5dd276dc6cb823c6b3a4aa818f7bd75"
+  },
+  "ShortSupports": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/ShortSupports.lean",
+    "public": "lean/ShortSupports.lean",
+    "sha256": "5673b2bfd8e4fb1bff3a8eced420aac00b49a7e8a301d0c0080b6ec11c6239b8"
+  },
+  "RankSupport": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/RankSupport.lean",
+    "public": "lean/RankSupport.lean",
+    "sha256": "c5ced33c48bd5d356a0abe0dc823f29963f498da2d833566e6b874ed8ecc9bb7"
+  },
+  "BoxTransport": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BoxTransport.lean",
+    "public": "lean/BoxTransport.lean",
+    "sha256": "af9d48ffbae99bc6a5599f83604e1b8b461050d0e29b22a335e5e8c8217011c5"
+  },
+  "BoxCore": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/BoxCore.lean",
+    "public": "lean/BoxCore.lean",
+    "sha256": "41bd8db7e202f2acae1bea5b482de0a1cb5320899e1bf5387a39eaff29d8b5cd"
+  },
+  "PrimeBlockSigned": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/PrimeBlockSigned.lean",
+    "public": "lean/PrimeBlockSigned.lean",
+    "sha256": "dcf9092020702f516f5831a62af5a7fe98181c89d9ab4a027f082b131951d890"
+  },
+  "AxisCore": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/AxisCore.lean",
+    "public": "lean/AxisCore.lean",
+    "sha256": "f2c91512d5d0f5695f66cedaa4c1c13ada83fbededef60c7d23d162e7a2a3033"
+  },
+  "SixObstruction": {
+    "source": "GB18-R9-Continue/03_LR_MultiComponent/SixObstruction.lean",
+    "public": "lean/SixObstruction.lean",
+    "sha256": "804176ac5be765f34a454920efe396c1a1dda67586aa696d2d7b7d6ade82838b"
+  }
+}

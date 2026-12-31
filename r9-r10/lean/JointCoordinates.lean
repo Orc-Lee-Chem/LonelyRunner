@@ -1,0 +1,102 @@
+import IsolatedSlopes
+
+/-! Integer coordinates on a pair of closed bad arcs. -/
+namespace GB18.Multi
+open Finset GB18.Mesh GB18.Blend GB18.Label PrimeBlockTools
+open scoped Classical
+set_option maxHeartbeats 850000
+variable {p : ℕ}
+
+
+variable {u v a b j k : ℕ} {x x' y y' V r : ℤ} {s : ℝ}
+
+def badPoint (p : ℕ) (s : ℝ) (V : ℤ) (j : ℕ) (x : ℤ) :=
+  j<p ∧ (p:ℤ) ∣ V*j-x ∧ |(x:ℝ)+V*s| ≤ (p:ℝ)/20
+
+theorem bad_point_iff (hp : 0<p) :
+    j ∈ arc 20 p s u ↔ ∃ x, badPoint p s u j x := by
+  constructor
+  · intro hj
+    obtain ⟨hj,k,hk⟩ := mem_filter.mp hj
+    have h := (grid_witness_iff u p j hp (1/20) s k).mp (by simpa [mul_div_assoc] using hk)
+    refine ⟨(u:ℤ)*j-p*k,mem_range.mp hj,⟨k,by ring⟩,?_⟩
+    rw [abs_le,Int.cast_natCast]
+    constructor <;> linarith only [h.1,h.2]
+  · rintro ⟨x,hj,⟨k,hk⟩,hx⟩
+    refine mem_filter.mpr ⟨mem_range.mpr hj,k,?_⟩
+    have h := (grid_witness_iff u p j hp (1/20) s k).mpr (by
+      rw [show (u:ℤ)*j-p*k=x by omega]
+      rw [abs_le,Int.cast_natCast] at hx
+      constructor <;> linarith only [hx.1,hx.2])
+    simpa [mul_div_assoc] using h
+
+theorem negate_bad (hx : badPoint p s V j x) : badPoint p s (-V) j (-x) := by
+  refine ⟨hx.1,?_,?_⟩
+  · convert dvd_neg.mpr hx.2.1 using 1
+    ring
+  · rw [Int.cast_neg,Int.cast_neg,neg_mul,← neg_add,abs_neg]
+    exact hx.2.2
+
+theorem signed_bad_iff (hp : 0<p) {σ : ℤ} (hσ : |σ|=1) :
+    j ∈ arc 20 p s v ↔ ∃ y, badPoint p s (σ*v) j y := by
+  rw [bad_point_iff hp]
+  have hh : σ=1 ∨ σ= -1 := by
+    rcases le_total 0 σ with h|h
+    · exact Or.inl (by rwa [abs_of_nonneg h] at hσ)
+    · rw [abs_of_nonpos h] at hσ
+      omega
+  rcases hh with h|h
+  · rw [h,one_mul]
+  · rw [h,neg_one_mul]
+    constructor
+    · rintro ⟨y,hy⟩
+      exact ⟨-y,negate_bad hy⟩
+    · rintro ⟨y,hy⟩
+      exact ⟨-y,by simpa using negate_bad hy⟩
+
+theorem bad_diameter (hx : badPoint p s V j x) (hx' : badPoint p s V k x') :
+    10*|x-x'| ≤ (p:ℤ) := by
+  have h₁ := abs_le.mp hx.2.2
+  have h₂ := abs_le.mp hx'.2.2
+  have hh : |(x:ℝ)-x'| ≤ (p:ℝ)/10 := by
+    rw [abs_le]
+    constructor <;> linarith only [h₁.1,h₁.2,h₂.1,h₂.2]
+  have he : 10*|(x:ℝ)-x'| ≤ (p:ℝ) := by linarith only [hh]
+  exact_mod_cast he
+
+theorem bad_unique (hx : badPoint p s V j x) (hx' : badPoint p s V j x') :
+    x=x' := by
+  have hd : (p:ℤ) ∣ x-x' := by
+    convert dvd_sub hx'.2.1 hx.2.1 using 1
+    ring
+  have := bad_diameter hx hx'
+  have := hx.1
+  exact sub_eq_zero.mp (Int.eq_zero_of_abs_lt_dvd hd (by omega))
+
+theorem bad_solution (hu : u.Coprime p) (hx : badPoint p s u j x) :
+    gridResidue u p x=j := by
+  obtain ⟨hj,⟨k,hk⟩,_⟩ := hx
+  exact solution_gridResidue u p hu hj x k (by omega)
+
+theorem pair_label (he : (p:ℤ) ∣ (b:ℤ)*V-a*u)
+    (hx : badPoint p s u j x) (hy : badPoint p s V j y) :
+    ∃ r : ℤ, (a:ℤ)*x-b*y=p*r := by
+  obtain ⟨l,hl⟩ := hx.2.1
+  obtain ⟨m,hm⟩ := hy.2.1
+  obtain ⟨n,hn⟩ := he
+  refine ⟨(b:ℤ)*m-a*l-n*j,?_⟩
+  linear_combination (b:ℤ)*hm-(a:ℤ)*hl-(j:ℤ)*hn
+
+theorem label_span (hp : 0<p) (hx : badPoint p s u j x) (hy : badPoint p s V j y)
+    (hx' : badPoint p s u k x') (hy' : badPoint p s V k y')
+    {r' : ℤ} (hr : (a:ℤ)*x-b*y=p*r) (hr' : (a:ℤ)*x'-b*y'=p*r') :
+    10*|r-r'| ≤ (a:ℤ)+b := by
+  have h := abs_sub ((a:ℤ)*(x-x')) ((b:ℤ)*(y-y'))
+  rw [show (a:ℤ)*(x-x')-b*(y-y')=p*(r-r') by linear_combination hr-hr',
+    abs_mul,abs_mul,abs_mul,abs_of_nonneg (Int.natCast_nonneg p),
+    abs_of_nonneg (Int.natCast_nonneg a),abs_of_nonneg (Int.natCast_nonneg b)] at h
+  apply le_of_mul_le_mul_left _ (show (0:ℤ)<p by omega)
+  linarith only [h,mul_le_mul_of_nonneg_left (bad_diameter hx hx') (Int.natCast_nonneg a),
+    mul_le_mul_of_nonneg_left (bad_diameter hy hy') (Int.natCast_nonneg b)]
+
+end GB18.Multi

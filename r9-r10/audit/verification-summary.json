@@ -1,0 +1,19 @@
+{
+  "group": "LonelyRunner",
+  "generated": "2026-12-31T16:48:14+08:00",
+  "lean": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "public_lean_modules": 356,
+  "all_modules_compiled": true,
+  "full_closure_fresh_replay": "AllModules",
+  "full_closure_fresh_passed": true,
+  "public_audit_compiled": true,
+  "key_fresh_replays": [
+    "AllModules",
+    "EntryTwenty",
+    "PublicAudit"
+  ],
+  "source_sha256_verified": true,
+  "notes": "All public Lean modules were compiled from the public copies. The full import closure was checked with leanchecker --fresh on audit/AllModules. The public per-module driver is included for optional module-level replay. Build logs, replay markers and machine paths are not part of this distribution."
+}

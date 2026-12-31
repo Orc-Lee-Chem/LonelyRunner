@@ -1,0 +1,25 @@
+GB18 LonelyRunner R9–R10
+========================
+
+This directory is an extension of the existing
+https://github.com/Orc-Lee-Chem/LonelyRunner repository.
+
+Original LonelyRunner code and publication documentation are Copyright 2026
+Cheng Li and licensed under Apache-2.0. The existing English manuscript is
+licensed under CC-BY-4.0; the manuscript and the Tablet subtree of the old
+repository are not part of this R9–R10 directory. The repository root licence
+and notice remain in force for the old material.
+
+The R9–R10 Lean development uses the public Goldbach Proofs Lonely Runner
+assembly for interface comparison:
+https://github.com/CGandGameEngineLearner/goldbach-proofs (Apache-2.0),
+commit 4db6efecd57cd09ffc489882e537a3d6febb8e29,
+file lean/Conjectures/LonelyRunner/PrimeBlockVerticalDissectionAssembly.lean
+(git blob 1899ee7d401b4aca2a0da081d280717160b85280). No public-site source
+file is vendored in this directory; the public T2 statement is cited for
+comparison only.
+
+The definitions and finite-grid tools in PrimeBlockTools follow the previous
+LonelyRunner repository at commit 2d0f3ded (Apache-2.0), as recorded in that
+file's header. The new R9–R10 modules are part of the same Apache-2.0
+repository. No separate licence is introduced by this directory.

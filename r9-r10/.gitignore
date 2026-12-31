@@ -1,0 +1,8 @@
+.lake/
+objects/
+audit/build-logs/
+audit/replay-ok/
+audit/__pycache__/
+__pycache__/
+*.log
+*.olean
